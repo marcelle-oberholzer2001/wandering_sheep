@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Wandering Sheep</title>
+<meta name="description" content="Get in touch with Wandering Sheep about orders, bulk enquiries or when we'll deliver to your town.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+
+<div class="page-banner">
+  <div class="veld"></div>
+  <div class="wrap">
+    <span class="eyebrow">Say Hello</span>
+    <h1>Get in touch</h1>
+    <p>Questions about an order, a bulk enquiry, or when we'll reach your town? We'd love to hear from you.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <h2>We'd love to hear from you</h2>
+      <p class="muted" style="margin-bottom:24px">Reach us on any of the below, or send a message and we'll get right back to you.</p>
+      <div class="line"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="#" id="c-phone">Phone</a></div>
+      <div class="line"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg><a href="#" id="c-email">Email</a></div>
+      <div class="line"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.2-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg><a href="#" id="c-wa">WhatsApp</a></div>
+      <div class="line"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="c-area">Serving our area</span></div>
+      <div class="socials">
+        <a href="#" id="s-wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.2-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
+        <a href="#" id="s-ig" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" id="s-fb" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      </div>
+    </div>
+    <form class="cform" id="enquiryForm">
+      <div class="field"><label>Your name</label><input required name="name" placeholder="Jan Botha"></div>
+      <div class="row2">
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@email.com"></div>
+        <div class="field"><label>Phone</label><input name="phone" placeholder="082 000 0000"></div>
+      </div>
+      <div class="field"><label>Message</label><textarea required name="msg" rows="5" placeholder="How can we help?"></textarea></div>
+      <button class="btn btn-primary btn-block" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="site" id="site-footer"></footer>
+<script src="assets/app.js"></script>
+<script>
+  // fill contact details from CONFIG once app.js has loaded
+  window.addEventListener("load",function(){
+    var p=document.getElementById("c-phone"); if(p){p.textContent=CONFIG.phoneDisplay;p.href="tel:"+CONFIG.phoneDisplay.replace(/\s/g,"");}
+    var e=document.getElementById("c-email"); if(e){e.textContent=CONFIG.email;e.href="mailto:"+CONFIG.email;}
+    var w=document.getElementById("c-wa"); if(w){w.textContent="WhatsApp us";w.href="https://wa.me/"+CONFIG.phoneWa;}
+    var a=document.getElementById("c-area"); if(a){a.textContent="Serving "+CONFIG.launchArea;}
+    var sw=document.getElementById("s-wa"); if(sw)sw.href="https://wa.me/"+CONFIG.phoneWa;
+    var ig=document.getElementById("s-ig"); if(ig)ig.href=CONFIG.instagram;
+    var fb=document.getElementById("s-fb"); if(fb)fb.href=CONFIG.facebook;
+  });
+</script>
+</body>
+</html>
