@@ -144,6 +144,8 @@ section{padding:88px 0}
 .split.rev .split-media{order:2}
 .split-media{aspect-ratio:4/5;border-radius:var(--radius);background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);display:grid;place-items:center;box-shadow:var(--shadow);overflow:hidden;position:relative}
 .split-media img.seal{width:66%;filter:drop-shadow(0 12px 26px rgba(0,0,0,.28))}
+.split-media.paper{background:var(--cream-2);border:1px solid var(--line)}
+.split-media.paper img.seal{width:90%;filter:drop-shadow(0 10px 22px rgba(43,53,29,.18))}
 .split-media.photo{background-size:cover;background-position:center}
 .split-copy h2{font-family:var(--font-serif);font-weight:600;font-size:clamp(28px,3.6vw,42px);letter-spacing:0;margin-bottom:18px}
 .split-copy p{color:var(--ink);margin-bottom:16px;font-size:18px}
